@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SniperDelay — Delay em Tempo Real na Live contra Stream-Snipers</title>
+  <meta name="description" content="Coloque e tire o delay na sua live com 1 clique sem parar ou reiniciar a transmissão no OBS Studio. Proteja suas partidas competitivas de Valorant, CS2, LoL, Fortnite, Warzone e muito mais." />
+  <meta name="theme-color" content="#0b0d14" />
+  <link rel="icon" type="image/png" href="assets/icon.png" />
+
+  <!-- Open Graph / Compartilhamento -->
+  <meta property="og:title" content="SniperDelay — Acabe com os Stream-Snipers na sua Live" />
+  <meta property="og:description" content="Ative e remova até 120s de delay em tempo real direto no OBS Studio, sem derrubar a live." />
+  <meta property="og:image" content="assets/hero-bg.jpg" />
+  <meta property="og:type" content="website" />
+
+  <!-- Tipografia Gamer + Leitura Limpa -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Dados Estruturados (SEO) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "SniperDelay",
+    "operatingSystem": "Windows 10, Windows 11",
+    "applicationCategory": "GameApplication",
+    "description": "Coloque e tire o delay na sua live em tempo real direto no OBS Studio para escapar de stream-snipers sem derrubar a transmissão.",
+    "offers": {
+      "@type": "Offer",
+      "price": "14.90",
+      "priceCurrency": "BRL",
+      "url": "https://bentofabricio.gumroad.com/l/sniperdelay"
+    }
+  }
+  </script>
+</head>
+<body>
+  <!-- ── Navegação ── -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar-inner">
+      <a href="#topo" class="brand" aria-label="SniperDelay Início">
+        <img src="assets/icon.png" alt="Ícone SniperDelay" class="brand-icon" />
+        <span class="brand-name">Sniper<span class="accent-text">Delay</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#demo">Na Prática</a>
+        <a href="#jogos">Jogos</a>
+        <a href="#como-funciona">Como Funciona</a>
+        <a href="#preco">Preço</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <a
+        href="https://bentofabricio.gumroad.com/l/sniperdelay"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn-primary btn-sm"
+      >
+        <span>Baixar App</span>
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M7 17L17 7" />
+          <path d="M7 7h10v10" />
+        </svg>
+      </a>
+    </div>
+  </header>
+
+  <main id="topo">
+    <!-- ── Hero ── -->
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-grid-overlay" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <!-- Coluna Esquerda: Proposta de Valor + CTA -->
+        <div class="hero-copy">
+          <div class="status-pill">
+            <span class="pulse-dot"></span>
+            <span>OBS Studio · Delay Real Sem Cair a Live</span>
+          </div>
+
+          <h1 class="hero-title">
+            Escape dos <span class="gradient-text">Stream-Snipers</span> com 1 clique.
+          </h1>
+
+          <p class="hero-subtitle">
+            Coloque e tire o delay de vídeo e áudio da sua live em tempo real —
+            <strong>sem parar, reiniciar ou mexer no servidor do OBS</strong>.
+            Ative quando puxar fila ranqueada e volte ao vivo instantaneamente para conversar com o chat.
+          </p>
+
+          <div class="hero-actions">
+            <a
+              href="https://bentofabricio.gumroad.com/l/sniperdelay"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary btn-lg"
+            >
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              <span>Baixar SniperDelay</span>
+            </a>
+
+            <a href="#demo" class="btn btn-ghost btn-lg">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <polygon points="6 4 20 12 6 20 6 4" />
+              </svg>
+              <span>Ver Simulação de Gameplay</span>
+            </a>
+          </div>
+
+          <div class="hero-meta">
+            <div class="meta-item">
+              <span class="meta-dot green"></span>
+              <span>Windows 10 / 11</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-dot purple"></span>
+              <span>OBS Studio (WebSocket)</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-dot cyan"></span>
+              <span>Twitch · YouTube · Kick</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Coluna Direita: Mockup Interativo Fiel ao App Real -->
+        <div class="hero-preview">
+          <div class="app-window" aria-label="Prévia interativa do aplicativo SniperDelay">
+            <div class="app-topbar">
+              <div class="app-brand">
+                <img src="assets/icon.png" alt="" width="22" height="22" />
+                <span>SniperDelay</span>
+              </div>
+              <div class="obs-badge">
+                <span class="obs-dot"></span>
+                <span>LIVE NO OBS</span>
+              </div>
+            </div>
+
+            <div class="app-body">
+              <div class="delay-display" id="appDisplay">
+                <span class="delay-status-chip" id="appStatusChip">
+                  🛡️ Proteção Anti-Snipe Ativa
+                </span>
+                <div class="delay-number-wrap">
+                  <span class="delay-number" id="appDelayValue">30</span>
+                  <span class="delay-unit">s</span>
+                </div>
+                <div class="buffer-info">
+                  <span class="buffer-dot"></span>
+                  <span>Buffer em RAM: 120s prontos (troca instantânea)</span>
+                </div>
+              </div>
+
+              <div class="presets-label">
+                <span>Teste os botões do app:</span>
+                <span class="hotkey-hint">Atalhos: Ctrl+Shift+0..4</span>
+              </div>
+
+              <div class="preset-grid" role="group" aria-label="Selecionar tempo de delay">
+                <button type="button" class="preset-btn" data-delay="0">
+                  <strong>Ao Vivo</strong>
+                  <small>0s · Chat</small>
+                </button>
+                <button type="button" class="preset-btn" data-delay="15">
+                  <strong>15s</strong>
+                  <small>Rápido</small>
+                </button>
+                <button type="button" class="preset-btn active" data-delay="30">
+                  <strong>30s</strong>
+                  <small>Recomendado</small>
+                </button>
+                <button type="button" class="preset-btn" data-delay="45">
+                  <strong>45s</strong>
+                  <small>Tático</small>
+                </button>
+                <button type="button" class="preset-btn" data-delay="60">
+                  <strong>60s</strong>
+                  <small>Competitivo</small>
+                </button>
+                <button type="button" class="preset-btn" data-delay="120">
+                  <strong>120s</strong>
+                  <small>Torneio</small>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Demo Interativa de Gameplay (Vídeo / Simulação Visual) ── -->
+    <section class="section demo-section" id="demo">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Demonstração em Gameplay</span>
+          <h2>Veja o que o <span class="accent-text">Stream-Sniper</span> vê quando o delay está ativo</h2>
+          <p>
+            Alterne entre <strong>Ao Vivo (0s)</strong> e <strong>SniperDelay ativo</strong> para comparar sua tela real com a transmissão que o adversário está assistindo.
+          </p>
+        </div>
+
+        <div class="demo-frame">
+          <div class="demo-stage">
+            <!-- Feed 1: Sua Tela Real -->
+            <div class="feed-card feed-real">
+              <div class="feed-header">
+                <span class="feed-pill live">● SUA TELA (TEMPO REAL)</span>
+                <span class="feed-clock" id="realClock">14:32</span>
+              </div>
+
+              <div class="gameplay-viewport">
+                <img src="assets/gameplay-fps.jpg" alt="Gameplay competitiva em primeira pessoa no bombsite" class="gameplay-img real-motion" />
+                <div class="crosshair" aria-hidden="true"></div>
+
+                <!-- Mini-radar tático animado -->
+                <div class="tactical-radar" aria-label="Minimapa em tempo real">
+                  <div class="radar-grid"></div>
+                  <div class="radar-site site-a">A</div>
+                  <div class="radar-site site-b">B</div>
+                  <div class="radar-player" id="realPlayerDot" title="Sua posição real"></div>
+                  <span class="radar-caption">RADAR REAL</span>
+                </div>
+
+                <div class="feed-footer-hud">
+                  <span class="hud-action" id="realStatusText">Rotacionando pelo Bombsite B</span>
+                  <span class="hud-fps">240 FPS</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Feed 2: Tela da Live (O que o Sniper assiste) -->
+            <div class="feed-card feed-sniper" id="sniperCard">
+              <div class="feed-header">
+                <span class="feed-pill delayed" id="sniperPill">🛡️ TELA DO SNIPER (-30s)</span>
+                <span class="feed-clock" id="sniperClock">14:02</span>
+              </div>
+
+              <div class="gameplay-viewport">
+                <img src="assets/gameplay-fps.jpg" alt="Visão da transmissão vista pelo stream-sniper" class="gameplay-img sniper-motion" id="sniperImg" />
+
+                <!-- Overlay de estado (Protegido vs Exposto) -->
+                <div class="sniper-overlay protected" id="sniperOverlay">
+                  <div class="sniper-badge" id="sniperBadge">
+                    <span class="sniper-badge-icon" id="sniperBadgeIcon">🛡️</span>
+                    <div>
+                      <strong id="sniperBadgeTitle">SNIPER NEUTRALIZADO</strong>
+                      <span id="sniperBadgeDesc">Ele vê sua posição de 30s atrás — informação inútil.</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Mini-radar da Live (mostra posição antiga quando protegido) -->
+                <div class="tactical-radar" aria-label="Minimapa visto pelo stream-sniper">
+                  <div class="radar-grid"></div>
+                  <div class="radar-site site-a">A</div>
+                  <div class="radar-site site-b">B</div>
+                  <div class="radar-ghost" id="sniperGhostDot" title="Posição atrasada vista pelo sniper"></div>
+                  <span class="radar-caption" id="sniperRadarLabel">SINAL ATRASADO</span>
+                </div>
+
+                <div class="feed-footer-hud">
+                  <span class="hud-action" id="sniperStatusText">Ainda marcando o Corredor A (antigo)</span>
+                  <span class="hud-delay-tag" id="sniperDelayTag">DELAY +30s</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Barra de Controles estilo Player de Vídeo -->
+          <div class="demo-controls">
+            <button type="button" class="play-toggle" id="playToggle" aria-label="Pausar ou retomar simulação">
+              <span id="playIcon">❚❚</span>
+              <span id="playText">Pausar</span>
+            </button>
+
+            <div class="demo-presets" role="group" aria-label="Testar níveis de delay na simulação">
+              <button type="button" class="demo-chip danger-chip" data-delay="0">Sem Delay (0s)</button>
+              <button type="button" class="demo-chip" data-delay="15">15s</button>
+              <button type="button" class="demo-chip active" data-delay="30">30s · Recomendado</button>
+              <button type="button" class="demo-chip" data-delay="60">60s</button>
+              <button type="button" class="demo-chip" data-delay="120">120s</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Jogos Competitivos ── -->
+    <section class="section games-section" id="jogos">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Compatibilidade Universal</span>
+          <h2>Feito para todos os <span class="accent-text">jogos competitivos</span></h2>
+          <p>
+            Como o SniperDelay atua direto no seu OBS Studio, ele protege sua gameplay em qualquer título competitivo transmitido ao vivo.
+          </p>
+        </div>
+
+        <!-- Faixa animada com os jogos mais transmitidos -->
+        <div class="games-marquee" aria-label="Lista de jogos competitivos populares">
+          <div class="marquee-track">
+            <span class="game-pill">VALORANT</span>
+            <span class="game-pill">Counter-Strike 2</span>
+            <span class="game-pill">League of Legends</span>
+            <span class="game-pill">Teamfight Tactics (TFT)</span>
+            <span class="game-pill">PUBG: Battlegrounds</span>
+            <span class="game-pill">Fortnite</span>
+            <span class="game-pill">Overwatch 2</span>
+            <span class="game-pill">Call of Duty: Warzone</span>
+            <span class="game-pill">Apex Legends</span>
+            <span class="game-pill">Rainbow Six Siege</span>
+            <span class="game-pill">Escape from Tarkov</span>
+            <span class="game-pill">Rust</span>
+            <span class="game-pill">Marvel Rivals</span>
+            <span class="game-pill">Dota 2</span>
+            <span class="game-pill">Dead by Daylight</span>
+            <span class="game-pill">Free Fire</span>
+            <!-- Duplicado para loop contínuo -->
+            <span class="game-pill" aria-hidden="true">VALORANT</span>
+            <span class="game-pill" aria-hidden="true">Counter-Strike 2</span>
+            <span class="game-pill" aria-hidden="true">League of Legends</span>
+            <span class="game-pill" aria-hidden="true">Teamfight Tactics (TFT)</span>
+            <span class="game-pill" aria-hidden="true">PUBG: Battlegrounds</span>
+            <span class="game-pill" aria-hidden="true">Fortnite</span>
+            <span class="game-pill" aria-hidden="true">Overwatch 2</span>
+            <span class="game-pill" aria-hidden="true">Call of Duty: Warzone</span>
+            <span class="game-pill" aria-hidden="true">Apex Legends</span>
+            <span class="game-pill" aria-hidden="true">Rainbow Six Siege</span>
+            <span class="game-pill" aria-hidden="true">Escape from Tarkov</span>
+            <span class="game-pill" aria-hidden="true">Rust</span>
+            <span class="game-pill" aria-hidden="true">Marvel Rivals</span>
+            <span class="game-pill" aria-hidden="true">Dota 2</span>
+            <span class="game-pill" aria-hidden="true">Dead by Daylight</span>
+            <span class="game-pill" aria-hidden="true">Free Fire</span>
+          </div>
+        </div>
+
+        <!-- 3 Categorias diretas ao ponto -->
+        <div class="categories-grid">
+          <article class="cat-card">
+            <div class="cat-icon">🎯</div>
+            <h3>FPS Tático &amp; Hero Shooters</h3>
+            <p>Esconda sua rotação, uso de utilitários, economia e posição de clutch em jogos onde cada segundo de informação decide o round.</p>
+            <div class="cat-tags">
+              <span>VALORANT</span>
+              <span>CS2</span>
+              <span>Overwatch 2</span>
+              <span>Rainbow Six</span>
+              <span>Marvel Rivals</span>
+            </div>
+          </article>
+
+          <article class="cat-card">
+            <div class="cat-icon">🪂</div>
+            <h3>Battle Royale &amp; Extraction</h3>
+            <p>Evite ser caçado no mapa aberto, emboscado no drop ou perder seu loot inteiro para quem assiste sua live na mesma fila.</p>
+            <div class="cat-tags">
+              <span>PUBG</span>
+              <span>Fortnite</span>
+              <span>Warzone</span>
+              <span>Apex Legends</span>
+              <span>Tarkov</span>
+              <span>Free Fire</span>
+            </div>
+          </article>
+
+          <article class="cat-card">
+            <div class="cat-icon">⚔️</div>
+            <h3>MOBA, Estratégia &amp; Survival</h3>
+            <p>Proteja rotações de jungle, posicionamento de peças no final de jogo, localização de base e cartas na mão sem atrapalhar sua live.</p>
+            <div class="cat-tags">
+              <span>LoL</span>
+              <span>TFT</span>
+              <span>Dota 2</span>
+              <span>Rust</span>
+              <span>Dead by Daylight</span>
+              <span>Poker</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Como Funciona (3 Passos Simples) ── -->
+    <section class="section steps-section" id="como-funciona">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Simples e Rápido</span>
+          <h2>Pronto para usar em <span class="accent-text">3 passos</span></h2>
+          <p>Sem configurações complicadas. Você ativa uma única vez e controla o delay sempre que quiser.</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-num">01</span>
+            <h3>Conecte ao OBS Studio</h3>
+            <p>Ative o servidor WebSocket no menu <em>Ferramentas</em> do OBS (até com a live já aberta). O SniperDelay conecta sozinho.</p>
+          </div>
+
+          <div class="step-card">
+            <span class="step-num">02</span>
+            <h3>Ative o delay na partida</h3>
+            <p>Escolha <strong>15s, 30s, 60s ou 120s</strong> (ou use atalhos de teclado). Vídeo e áudio atrasam na hora, sem derrubar a transmissão.</p>
+          </div>
+
+          <div class="step-card">
+            <span class="step-num">03</span>
+            <h3>Volte ao vivo para o chat</h3>
+            <p>Acabou a partida? Clique em <strong>Ao Vivo (0s)</strong> ou aperte <code>0</code> para voltar ao tempo real instantaneamente.</p>
+          </div>
+        </div>
+
+        <div class="perks-bar">
+          <div class="perk">✓ Não reinicia nem derruba a live</div>
+          <div class="perk">✓ Buffer inteligente em RAM (até 120s)</div>
+          <div class="perk">✓ Vídeo, áudio do jogo e microfone sincronizados</div>
+          <div class="perk">✓ Volta para 0s automaticamente ao fechar</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Preço ── -->
+    <section class="section pricing-section" id="preco">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Plano Único · Sem Complicação</span>
+          <h2>Proteja todas as suas lives por <span class="accent-text">menos de R$ 0,50/dia</span></h2>
+          <p>
+            Acesso completo ao SniperDelay para Windows com ativação imediata após a assinatura no Gumroad.
+          </p>
+        </div>
+
+        <div class="pricing-card">
+          <div class="pricing-glow" aria-hidden="true"></div>
+          <div class="pricing-top">
+            <span class="pricing-badge">⚡ ACESSO COMPLETO</span>
+            <h3>SniperDelay Pro</h3>
+            <p class="pricing-desc">Tudo o que você precisa para jogar ranqueadas protegido contra stream-snipers.</p>
+          </div>
+
+          <div class="pricing-amount">
+            <span class="currency">R$</span>
+            <span class="price-value">14,90</span>
+            <span class="price-period">/mês</span>
+          </div>
+          <p class="pricing-subnote">Assinatura mensal · Cancele quando quiser, sem fidelidade</p>
+
+          <ul class="pricing-features">
+            <li><span class="check-icon">✓</span><span>Delay em tempo real de <strong>0s até 120s</strong> direto no OBS Studio</span></li>
+            <li><span class="check-icon">✓</span><span>Troca instantânea por <strong>1 clique ou atalhos globais</strong> sem cair a live</span></li>
+            <li><span class="check-icon">✓</span><span>Vídeo, áudio do jogo e microfone sincronizados em RAM</span></li>
+            <li><span class="check-icon">✓</span><span>Compatível com <strong>qualquer jogo competitivo</strong> (Twitch, YouTube, Kick)</span></li>
+            <li><span class="check-icon">✓</span><span>Chave individual vinculada ao seu PC (ativação na hora)</span></li>
+            <li><span class="check-icon">✓</span><span>Tolerância offline de 24h e atualizações inclusas</span></li>
+          </ul>
+
+          <a
+            href="https://bentofabricio.gumroad.com/l/sniperdelay"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary btn-xl pricing-cta"
+          >
+            <span>Assinar e Baixar Agora</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 17L17 7" />
+              <path d="M7 7h10v10" />
+            </svg>
+          </a>
+
+          <p class="pricing-trust">
+            Pagamento seguro via Gumroad · Download e chave enviados imediatamente por e-mail
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── FAQ ── -->
+    <section class="section faq-section" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Dúvidas Frequentes</span>
+          <h2>Perguntas <span class="accent-text">rápidas</span> antes de baixar</h2>
+          <p>Tudo o que os streamers mais perguntam sobre o SniperDelay no OBS Studio.</p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>
+              <span>Preciso derrubar ou reiniciar a live para ativar ou tirar o delay?</span>
+              <span class="faq-chevron" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                Não! Esse é o principal diferencial do SniperDelay. Você pode ligar o delay ao puxar uma partida ranqueada e voltar para <strong>Ao Vivo (0s)</strong> assim que o jogo acabar para conversar com o chat — sem encerrar ou reiniciar sua transmissão no OBS Studio.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Funciona na Twitch, YouTube, Kick e qualquer jogo competitivo?</span>
+              <span class="faq-chevron" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                Sim. Como o SniperDelay trabalha diretamente conectado ao seu <strong>OBS Studio</strong> via WebSocket, ele funciona em qualquer plataforma de live (Twitch, YouTube, Kick, TikTok Live) e em qualquer jogo capturado — VALORANT, CS2, LoL, TFT, PUBG, Fortnite, Warzone, Overwatch 2, Tarkov, Rust e muito mais.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>O áudio do jogo e o meu microfone também ficam sincronizados no delay?</span>
+              <span class="faq-chevron" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                Sim. O vídeo e o áudio entram juntos no buffer para manter tudo sincronizado na transmissão, com opção nas configurações do app para incluir o microfone e silenciar automaticamente o áudio ao vivo do OBS evitando eco.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>O app pesa no PC ou derruba o FPS durante a gameplay?</span>
+              <span class="faq-chevron" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                O SniperDelay foi projetado para jogos competitivos: ele mantém um buffer enxuto em memória RAM (até 120 segundos) para troca imediata, preservando o desempenho do seu computador durante as partidas.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Como recebo o aplicativo e como funciona a assinatura de R$ 14,90/mês?</span>
+              <span class="faq-chevron" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                Logo após concluir o checkout no Gumroad, você recebe imediatamente o download do SniperDelay (Windows 10/11) e sua <strong>chave de licença única</strong> por e-mail. Basta colar a chave no app para ativar no seu PC (1 computador por licença). Você pode cancelar a renovação quando quiser direto na sua conta do Gumroad.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>E se a internet oscilar ou eu fechar o SniperDelay com a live aberta?</span>
+              <span class="faq-chevron" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                O aplicativo possui tolerância offline de 24 horas após a validação da licença para não interromper sua live caso a conexão oscile. E, se você fechar o app durante a transmissão, ele restaura sua cena para <strong>0s (ao vivo)</strong> automaticamente antes de encerrar.
+              </p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Chamada Final para Download (Gumroad) ── -->
+    <section class="section cta-section" id="download">
+      <div class="container">
+        <div class="cta-box">
+          <div class="cta-glow" aria-hidden="true"></div>
+          <img src="assets/icon.png" alt="Logo SniperDelay" class="cta-logo" />
+          <h2>Jogue suas ranqueadas sem <span class="gradient-text">Stream-Snipers</span></h2>
+          <p>
+            Adquira e baixe o SniperDelay na página oficial. Ativação rápida por chave de licença e proteção imediata no seu OBS Studio.
+          </p>
+
+          <a
+            href="https://bentofabricio.gumroad.com/l/sniperdelay"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary btn-xl"
+          >
+            <span>Baixar SniperDelay Agora</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 17L17 7" />
+              <path d="M7 7h10v10" />
+            </svg>
+          </a>
+
+          <span class="cta-note">
+            Checkout e download oficial via Gumroad · Compatível com Windows 10/11 + OBS Studio
+          </span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ── Rodapé Minimalista ── -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="brand">
+        <img src="assets/icon.png" alt="" class="brand-icon small" />
+        <span class="brand-name">Sniper<span class="accent-text">Delay</span></span>
+      </div>
+
+      <p class="footer-copy">Proteção anti-snipe em tempo real para streamers competitivos.</p>
+
+      <a
+        href="https://bentofabricio.gumroad.com/l/sniperdelay"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="footer-link"
+      >
+        Página oficial no Gumroad ↗
+      </a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
